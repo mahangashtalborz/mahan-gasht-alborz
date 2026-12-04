@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahangashtalborz.github.io/mahan-gasht-alborz/sitemap.xml
